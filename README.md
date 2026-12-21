@@ -1,4 +1,4 @@
-# Advent-of-code-2026
+# Advent-of-code
 My solutions to **https://adventofcode.com/**
 
 **Programming languages:** Python
