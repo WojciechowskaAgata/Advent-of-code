@@ -3,7 +3,7 @@ with open("day2.txt") as file:
     lines = file.readlines()
 for line in lines:
     list_day2.append(line.split(","))
-print(list_day2)
+#print(list_day2)
 
 #Part one
 counter = 0
@@ -16,3 +16,4 @@ for i in range(len(list_day2[0])):
             counter += left
         left +=1
 print("First answer:",counter)
+
