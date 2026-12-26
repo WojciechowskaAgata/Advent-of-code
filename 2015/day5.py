@@ -24,6 +24,7 @@ def nice_sting(text):
             return False
     return True
 
+# part one
 counter = 0
 for i in range(len(list_day5)):
     if nice_sting(list_day5[i]):
