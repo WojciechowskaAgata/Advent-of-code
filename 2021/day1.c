@@ -22,13 +22,7 @@ int main() {
     rewind(f);
     //part two
     result = 0;
-    int window_a = 0;
-    int window_b = 0;
-    int window_c = 0;
-    int a_counter = 0;
-    int b_counter = 0;
-    int c_counter = 0;
-    int previous_window = 0;
+    int window_a, window_b, window_c, a_counter, b_counter, c_counter, previous_window = 0;
     int measurement;
     for (int i = 0; i<3;i++) {
         fscanf(f,"%d",&measurement);
