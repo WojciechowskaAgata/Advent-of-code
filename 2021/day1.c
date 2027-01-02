@@ -55,21 +55,13 @@ int main() {
     a_counter = 0;
     window_a = 0;
     while (fscanf(f,"%d",&measurement)==1) {
-        if (a_counter == 1) {
+        if (a_counter != 3) {
             window_b += measurement;
             window_a += measurement;
             window_c += measurement;
             b_counter +=1;
             a_counter +=1;
             c_counter+=1;
-        }
-        else if (a_counter == 2 || a_counter == 0) {
-            window_a += measurement;
-            window_b += measurement;
-            window_c += measurement;
-            a_counter +=1;
-            b_counter += 1;
-            c_counter +=1;
         }
         if (a_counter == 3) {
             if (previous_window < window_a) {
